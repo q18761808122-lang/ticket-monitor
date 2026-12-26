@@ -14,11 +14,11 @@
     "remind_count": 0
   },
   "xuezhiqian_taiyuan_ypiao": {
-    "status": "available",
-    "message": "https://www.ypiao.com/t_113812/ → 可能有票（关键词交叉命中）",
-    "last_change": "2026-12-20T17:46:49.323172",
+    "status": "unknown",
+    "message": "https://www.ypiao.com/t_113812/ → 页面请求失败",
+    "last_change": "2026-12-26T15:56:25.562779",
     "last_remind": "2026-12-26T09:46:06.062661",
-    "remind_count": 24
+    "remind_count": 0
   },
   "xuezhiqian_taiyuan_dahe": {
     "status": "sold_out",
@@ -357,11 +357,11 @@
     "remind_count": 0
   },
   "auto_generic_ypiao_113812": {
-    "status": "available",
-    "message": "https://www.ypiao.com/t_113812/ → 可能有票（关键词交叉命中）",
-    "last_change": "2026-12-24T14:42:26.397196",
+    "status": "unknown",
+    "message": "https://www.ypiao.com/t_113812/ → 页面请求失败",
+    "last_change": "2026-12-26T16:16:24.265592",
     "last_remind": "2026-12-26T10:03:39.375325",
-    "remind_count": 8
+    "remind_count": 0
   },
   "auto_generic_motianlun_682c3c88f1b2200001985198": {
     "status": "unknown",
@@ -371,9 +371,9 @@
     "remind_count": 0
   },
   "auto_generic_dahe_xuezhiqian": {
-    "status": "sold_out",
-    "message": "https://m.dahepiao.com/yc/xuezhiqaintaiyuanych/ → 已售罄",
-    "last_change": "2026-12-25T19:16:47.985489",
+    "status": "unknown",
+    "message": "https://m.dahepiao.com/yc/xuezhiqaintaiyuanych/ → 无法确定",
+    "last_change": "2026-12-26T16:15:35.446267",
     "last_remind": "",
     "remind_count": 0
   },
@@ -427,9 +427,9 @@
     "remind_count": 0
   },
   "auto_generic_zhangjiechengduyanchanghui": {
-    "status": "unknown",
-    "message": "https://m.dahepiao.com/yc/zhangjiechengduyanchanghui → 无法确定",
-    "last_change": "2026-12-25T19:08:20.669151",
+    "status": "sold_out",
+    "message": "https://m.dahepiao.com/yc/zhangjiechengduyanchanghui → 已售罄",
+    "last_change": "2026-12-26T16:05:49.338828",
     "last_remind": "",
     "remind_count": 0
   },
@@ -521,8 +521,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/yc/chenyixunchangsha/ → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-26T10:08:12.282780",
-    "last_remind": "2026-12-26T10:08:12.282780",
-    "remind_count": 0
+    "last_remind": "2026-12-26T16:21:13.597601",
+    "remind_count": 1
   },
   "auto_generic_116094": {
     "status": "unknown",
@@ -584,8 +584,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/yc/zjbjychmp → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:21:47.837743",
-    "last_remind": "2026-12-26T09:53:32.079071",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:03:32.968274",
+    "remind_count": 51
   },
   "auto_generic_dahe_8724": {
     "status": "unknown",
@@ -612,8 +612,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/yc/linjunjiewuhanyanchanghui/ → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:25:28.259617",
-    "last_remind": "2026-12-26T09:56:59.709881",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:07:42.087207",
+    "remind_count": 51
   },
   "auto_generic_dahe_3723": {
     "status": "unknown",
@@ -644,18 +644,18 @@
     "remind_count": 0
   },
   "auto_generic_dengziqibeijingyanchanghui": {
-    "status": "available",
-    "message": "https://www.dahepiao.com/yc/dengziqibeijingyanchanghui/ → 可能有票（关键词交叉命中）",
-    "last_change": "2026-09-29T18:32:07.868434",
+    "status": "unknown",
+    "message": "https://www.dahepiao.com/yc/dengziqibeijingyanchanghui/ → 页面请求失败",
+    "last_change": "2026-12-26T16:17:41.803634",
     "last_remind": "2026-12-26T10:05:13.639854",
-    "remind_count": 349
+    "remind_count": 0
   },
   "auto_generic_dahe_1921": {
-    "status": "available",
-    "message": "https://www.dahepiao.com/yanchupiaowu1/ych/20200416132407.html → 可能有票（关键词交叉命中）",
-    "last_change": "2026-09-29T18:32:09.241254",
+    "status": "unknown",
+    "message": "https://www.dahepiao.com/yanchupiaowu1/ych/20200416132407.html → 页面请求失败",
+    "last_change": "2026-12-26T16:17:43.131642",
     "last_remind": "2026-12-26T10:05:14.990680",
-    "remind_count": 349
+    "remind_count": 0
   },
   "auto_generic_dahe_8796": {
     "status": "unknown",
@@ -2492,11 +2492,11 @@
     "remind_count": 0
   },
   "auto_generic_dahe_6159": {
-    "status": "available",
-    "message": "https://www.dahepiao.com/yanchupiaowu1/ych/20200416132407.html → 可能有票（关键词交叉命中）",
-    "last_change": "2026-09-29T18:32:33.313389",
+    "status": "unknown",
+    "message": "https://www.dahepiao.com/yanchupiaowu1/ych/20200416132407.html → 页面请求失败",
+    "last_change": "2026-12-26T16:18:09.655692",
     "last_remind": "2026-12-26T10:05:35.992752",
-    "remind_count": 349
+    "remind_count": 0
   },
   "auto_generic_dahe_1529": {
     "status": "unknown",
@@ -2604,11 +2604,11 @@
     "remind_count": 0
   },
   "auto_generic_dahe_2845": {
-    "status": "available",
-    "message": "https://www.dahepiao.com/yanchupiaowu1/ych/20200416132407.html → 可能有票（关键词交叉命中）",
-    "last_change": "2026-09-29T18:32:34.810659",
+    "status": "unknown",
+    "message": "https://www.dahepiao.com/yanchupiaowu1/ych/20200416132407.html → 页面请求失败",
+    "last_change": "2026-12-26T16:18:11.208988",
     "last_remind": "2026-12-26T10:05:39.276070",
-    "remind_count": 349
+    "remind_count": 0
   },
   "auto_generic_dahe_9535": {
     "status": "unknown",
@@ -2744,11 +2744,11 @@
     "remind_count": 0
   },
   "auto_generic_dahe_6866": {
-    "status": "available",
-    "message": "https://www.dahepiao.com/yanchupiaowu1/ych/20200416132407.html → 可能有票（关键词交叉命中）",
-    "last_change": "2026-09-29T18:32:36.168682",
+    "status": "unknown",
+    "message": "https://www.dahepiao.com/yanchupiaowu1/ych/20200416132407.html → 页面请求失败",
+    "last_change": "2026-12-26T16:18:13.635780",
     "last_remind": "2026-12-26T10:05:41.015330",
-    "remind_count": 349
+    "remind_count": 0
   },
   "auto_generic_dahe_6579": {
     "status": "unknown",
@@ -2779,11 +2779,11 @@
     "remind_count": 0
   },
   "auto_generic_dahe_859": {
-    "status": "available",
-    "message": "https://www.dahepiao.com/yanchupiaowu1/ych/20200416132407.html → 可能有票（关键词交叉命中）",
-    "last_change": "2026-09-29T18:34:25.408862",
+    "status": "unknown",
+    "message": "https://www.dahepiao.com/yanchupiaowu1/ych/20200416132407.html → 页面请求失败",
+    "last_change": "2026-12-26T16:19:38.979698",
     "last_remind": "2026-12-26T10:06:50.396205",
-    "remind_count": 349
+    "remind_count": 0
   },
   "auto_generic_dahe_9982": {
     "status": "unknown",
@@ -2828,11 +2828,11 @@
     "remind_count": 0
   },
   "auto_generic_dahe_3451": {
-    "status": "available",
-    "message": "https://www.dahepiao.com/yanchupiaowu1/ych/20200416132407.html → 可能有票（关键词交叉命中）",
-    "last_change": "2026-09-29T18:32:37.623592",
+    "status": "unknown",
+    "message": "https://www.dahepiao.com/yanchupiaowu1/ych/20200416132407.html → 页面请求失败",
+    "last_change": "2026-12-26T16:18:14.920699",
     "last_remind": "2026-12-26T10:05:42.177388",
-    "remind_count": 349
+    "remind_count": 0
   },
   "auto_generic_dahe_4111": {
     "status": "unknown",
@@ -2929,8 +2929,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/yanchupiaowu1/ych/20201221178210.html → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:22:21.008157",
-    "last_remind": "2026-12-26T09:54:02.464328",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:04:05.772270",
+    "remind_count": 51
   },
   "auto_generic_dahe_7754": {
     "status": "unknown",
@@ -3276,11 +3276,11 @@
     "remind_count": 0
   },
   "auto_generic_dahe_5102": {
-    "status": "available",
-    "message": "https://www.dahepiao.com/yanchupiaowu1/ych/20200416132407.html → 可能有票（关键词交叉命中）",
-    "last_change": "2026-09-29T18:32:52.913109",
+    "status": "unknown",
+    "message": "https://www.dahepiao.com/yanchupiaowu1/ych/20200416132407.html → 页面请求失败",
+    "last_change": "2026-12-26T16:18:26.227446",
     "last_remind": "2026-12-26T10:05:50.268834",
-    "remind_count": 349
+    "remind_count": 0
   },
   "auto_generic_dahe_5958": {
     "status": "unknown",
@@ -3353,11 +3353,11 @@
     "remind_count": 0
   },
   "auto_generic_dahe_4986": {
-    "status": "available",
-    "message": "https://www.dahepiao.com/yanchupiaowu1/ych/20200416132407.html → 可能有票（关键词交叉命中）",
-    "last_change": "2026-09-29T18:32:58.019363",
+    "status": "unknown",
+    "message": "https://www.dahepiao.com/yanchupiaowu1/ych/20200416132407.html → 页面请求失败",
+    "last_change": "2026-12-26T16:18:30.766033",
     "last_remind": "2026-12-26T10:05:53.670809",
-    "remind_count": 349
+    "remind_count": 0
   },
   "auto_generic_dahe_3736": {
     "status": "unknown",
@@ -3440,8 +3440,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/yc/zhangjiebeijingyanchanghui/ → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:22:23.154484",
-    "last_remind": "2026-12-26T09:54:03.505134",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:04:10.280360",
+    "remind_count": 51
   },
   "auto_generic_dahe_4046": {
     "status": "unknown",
@@ -3486,11 +3486,11 @@
     "remind_count": 0
   },
   "auto_generic_dahe_3363": {
-    "status": "available",
-    "message": "https://www.dahepiao.com/yanchupiaowu1/ych/20200416132407.html → 可能有票（关键词交叉命中）",
-    "last_change": "2026-09-29T18:33:02.145352",
+    "status": "unknown",
+    "message": "https://www.dahepiao.com/yanchupiaowu1/ych/20200416132407.html → 页面请求失败",
+    "last_change": "2026-12-26T16:18:35.565127",
     "last_remind": "2026-12-26T10:05:57.829476",
-    "remind_count": 349
+    "remind_count": 0
   },
   "auto_generic_dahe_7192": {
     "status": "unknown",
@@ -3584,11 +3584,11 @@
     "remind_count": 0
   },
   "auto_generic_dahe_6522": {
-    "status": "available",
-    "message": "https://www.dahepiao.com/yanchupiaowu1/ych/20200416132407.html → 可能有票（关键词交叉命中）",
-    "last_change": "2026-09-29T18:33:07.120426",
+    "status": "unknown",
+    "message": "https://www.dahepiao.com/yanchupiaowu1/ych/20200416132407.html → 页面请求失败",
+    "last_change": "2026-12-26T16:18:38.968464",
     "last_remind": "2026-12-26T10:06:01.021756",
-    "remind_count": 349
+    "remind_count": 0
   },
   "auto_generic_dahe_878": {
     "status": "unknown",
@@ -3724,11 +3724,11 @@
     "remind_count": 0
   },
   "auto_generic_dahe_516": {
-    "status": "available",
-    "message": "https://www.dahepiao.com/yanchupiaowu1/ych/20200416132407.html → 可能有票（关键词交叉命中）",
-    "last_change": "2026-09-29T18:33:11.444621",
+    "status": "unknown",
+    "message": "https://www.dahepiao.com/yanchupiaowu1/ych/20200416132407.html → 页面请求失败",
+    "last_change": "2026-12-26T16:18:42.832243",
     "last_remind": "2026-12-26T10:06:03.354481",
-    "remind_count": 349
+    "remind_count": 0
   },
   "auto_generic_dahe_7": {
     "status": "unknown",
@@ -3846,8 +3846,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/news1/20201223178795.html → 有票/可购买",
     "last_change": "2026-12-21T10:58:29.164483",
-    "last_remind": "2026-12-26T09:54:05.771268",
-    "remind_count": 20
+    "last_remind": "2026-12-26T16:04:12.428420",
+    "remind_count": 21
   },
   "auto_generic_5750": {
     "status": "unknown",
@@ -3871,11 +3871,11 @@
     "remind_count": 0
   },
   "auto_generic_dahe_2460": {
-    "status": "available",
-    "message": "https://www.dahepiao.com/yanchupiaowu1/ych/20200416132407.html → 可能有票（关键词交叉命中）",
-    "last_change": "2026-09-29T18:33:17.390062",
+    "status": "unknown",
+    "message": "https://www.dahepiao.com/yanchupiaowu1/ych/20200416132407.html → 页面请求失败",
+    "last_change": "2026-12-26T16:18:47.193368",
     "last_remind": "2026-12-26T10:06:06.776723",
-    "remind_count": 349
+    "remind_count": 0
   },
   "auto_generic_dahe_9461": {
     "status": "unknown",
@@ -4011,11 +4011,11 @@
     "remind_count": 0
   },
   "auto_generic_dahe_2998": {
-    "status": "available",
-    "message": "https://www.dahepiao.com/yanchupiaowu1/ych/20200416132407.html → 可能有票（关键词交叉命中）",
-    "last_change": "2026-09-29T18:33:22.625121",
+    "status": "unknown",
+    "message": "https://www.dahepiao.com/yanchupiaowu1/ych/20200416132407.html → 页面请求失败",
+    "last_change": "2026-12-26T16:18:50.689025",
     "last_remind": "2026-12-26T10:06:10.156599",
-    "remind_count": 349
+    "remind_count": 0
   },
   "auto_generic_dahe_8140": {
     "status": "unknown",
@@ -4105,8 +4105,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/news1/20201223178795.html → 有票/可购买",
     "last_change": "2026-12-21T10:58:31.933237",
-    "last_remind": "2026-12-26T09:54:08.920129",
-    "remind_count": 20
+    "last_remind": "2026-12-26T16:04:17.121432",
+    "remind_count": 21
   },
   "auto_generic_114307": {
     "status": "unknown",
@@ -4137,11 +4137,11 @@
     "remind_count": 0
   },
   "auto_generic_dahe_4347": {
-    "status": "available",
-    "message": "https://www.dahepiao.com/yanchupiaowu1/ych/20200416132407.html → 可能有票（关键词交叉命中）",
-    "last_change": "2026-09-29T18:33:27.701072",
+    "status": "unknown",
+    "message": "https://www.dahepiao.com/yanchupiaowu1/ych/20200416132407.html → 页面请求失败",
+    "last_change": "2026-12-26T16:18:55.483509",
     "last_remind": "2026-12-26T10:06:13.246396",
-    "remind_count": 349
+    "remind_count": 0
   },
   "auto_generic_dahe_5427": {
     "status": "unknown",
@@ -4469,8 +4469,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/news1/20201223178795.html → 有票/可购买",
     "last_change": "2026-12-21T10:58:35.026457",
-    "last_remind": "2026-12-26T09:54:12.866093",
-    "remind_count": 20
+    "last_remind": "2026-12-26T16:04:21.125032",
+    "remind_count": 21
   },
   "auto_generic_dahe_8008": {
     "status": "unknown",
@@ -4585,10 +4585,10 @@
     "remind_count": 0
   },
   "auto_generic_sunyanzibeijingmp": {
-    "status": "unknown",
-    "message": "http://www.dahepiao.com/yc/sunyanzibeijingmp/ → 页面请求失败",
-    "last_change": "2026-12-26T09:52:23.718020",
-    "last_remind": "2026-12-26T03:14:17.031180",
+    "status": "available",
+    "message": "http://www.dahepiao.com/yc/sunyanzibeijingmp/ → 可能有票（关键词交叉命中）",
+    "last_change": "2026-12-26T16:02:41.736659",
+    "last_remind": "2026-12-26T16:02:41.736659",
     "remind_count": 0
   },
   "auto_generic_dahe_876": {
@@ -4637,8 +4637,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/news1/20201223178795.html → 有票/可购买",
     "last_change": "2026-12-21T10:58:38.576009",
-    "last_remind": "2026-12-26T09:54:14.270353",
-    "remind_count": 20
+    "last_remind": "2026-12-26T16:04:22.539767",
+    "remind_count": 21
   },
   "auto_generic_dahe_3312": {
     "status": "unknown",
@@ -4931,8 +4931,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/news1/20201223178795.html → 有票/可购买",
     "last_change": "2026-12-21T10:59:09.075142",
-    "last_remind": "2026-12-26T09:54:47.090675",
-    "remind_count": 20
+    "last_remind": "2026-12-26T16:05:02.385126",
+    "remind_count": 21
   },
   "auto_generic_dahe_8647": {
     "status": "unknown",
@@ -4956,17 +4956,17 @@
     "remind_count": 0
   },
   "auto_generic_dahe_79": {
-    "status": "unknown",
-    "message": "https://www.dahepiao.com/yanchupiaowu1/ych/20230428378539.html → 页面请求失败",
-    "last_change": "2026-12-26T09:48:30.483944",
-    "last_remind": "2026-12-26T03:09:54.994716",
+    "status": "available",
+    "message": "https://www.dahepiao.com/yanchupiaowu1/ych/20230428378539.html → 可能有票（关键词交叉命中）",
+    "last_change": "2026-12-26T15:58:05.331068",
+    "last_remind": "2026-12-26T15:58:05.331068",
     "remind_count": 0
   },
   "auto_generic_dahe_7738": {
-    "status": "unknown",
-    "message": "http://www.dahepiao.com/yanchupiaowu1/ych/2017080328664.html → 页面请求失败",
-    "last_change": "2026-12-26T09:48:32.830206",
-    "last_remind": "2026-12-26T03:09:56.547193",
+    "status": "available",
+    "message": "http://www.dahepiao.com/yanchupiaowu1/ych/2017080328664.html → 可能有票（关键词交叉命中）",
+    "last_change": "2026-12-26T15:58:24.045206",
+    "last_remind": "2026-12-26T15:58:24.045206",
     "remind_count": 0
   },
   "auto_generic_dahe_1568": {
@@ -5883,8 +5883,8 @@
     "status": "available",
     "message": "http://www.dahepiao.com/yc/sunyanzibeijing/ → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:21:05.069506",
-    "last_remind": "2026-12-26T09:52:52.422619",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:02:44.152211",
+    "remind_count": 51
   },
   "auto_generic_113684": {
     "status": "unknown",
@@ -6205,8 +6205,8 @@
     "status": "available",
     "message": "http://www.dahepiao.com/yanchupiaowu1/ych/2016071318416.html → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:22:48.825699",
-    "last_remind": "2026-12-26T09:54:27.574494",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:04:38.991622",
+    "remind_count": 51
   },
   "auto_generic_99048": {
     "status": "unknown",
@@ -6380,8 +6380,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/news1/20201223178795.html → 有票/可购买",
     "last_change": "2026-12-21T10:58:46.984108",
-    "last_remind": "2026-12-26T09:54:23.519850",
-    "remind_count": 20
+    "last_remind": "2026-12-26T16:04:34.640012",
+    "remind_count": 21
   },
   "auto_generic_dahe_3320": {
     "status": "unknown",
@@ -6464,8 +6464,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/news1/20201223178795.html → 有票/可购买",
     "last_change": "2026-12-21T10:58:49.754229",
-    "last_remind": "2026-12-26T09:54:25.019926",
-    "remind_count": 20
+    "last_remind": "2026-12-26T16:04:35.886661",
+    "remind_count": 21
   },
   "auto_generic_2712": {
     "status": "unknown",
@@ -6475,11 +6475,11 @@
     "remind_count": 0
   },
   "auto_generic_dahe_39": {
-    "status": "available",
-    "message": "https://www.dahepiao.com/yanchupiaowu1/ych/20200416132407.html → 可能有票（关键词交叉命中）",
-    "last_change": "2026-09-29T18:34:29.427938",
+    "status": "unknown",
+    "message": "https://www.dahepiao.com/yanchupiaowu1/ych/20200416132407.html → 页面请求失败",
+    "last_change": "2026-12-26T16:19:43.591857",
     "last_remind": "2026-12-26T10:06:53.539439",
-    "remind_count": 349
+    "remind_count": 0
   },
   "auto_generic_dahe_9113": {
     "status": "unknown",
@@ -6520,8 +6520,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/yanchupiaowu1/ych/2018040535092.html → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:22:54.252549",
-    "last_remind": "2026-12-26T09:54:30.701337",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:04:42.562082",
+    "remind_count": 51
   },
   "auto_generic_dahe_9936": {
     "status": "unknown",
@@ -6538,11 +6538,11 @@
     "remind_count": 0
   },
   "auto_generic_dahe_9763": {
-    "status": "available",
-    "message": "https://www.dahepiao.com/yanchupiaowu1/ych/20200416132407.html → 可能有票（关键词交叉命中）",
-    "last_change": "2026-09-29T18:34:30.872576",
+    "status": "unknown",
+    "message": "https://www.dahepiao.com/yanchupiaowu1/ych/20200416132407.html → 页面请求失败",
+    "last_change": "2026-12-26T16:19:47.507221",
     "last_remind": "2026-12-26T10:06:54.645492",
-    "remind_count": 349
+    "remind_count": 0
   },
   "auto_generic_dahe_6376": {
     "status": "unknown",
@@ -6590,8 +6590,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/news1/20201223178795.html → 有票/可购买",
     "last_change": "2026-12-21T10:58:51.094320",
-    "last_remind": "2026-12-26T09:54:26.642152",
-    "remind_count": 20
+    "last_remind": "2026-12-26T16:04:40.197679",
+    "remind_count": 21
   },
   "auto_generic_2776": {
     "status": "unknown",
@@ -6632,8 +6632,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/news1/20201223178795.html → 有票/可购买",
     "last_change": "2026-12-21T10:58:53.865268",
-    "last_remind": "2026-12-26T09:54:29.106423",
-    "remind_count": 20
+    "last_remind": "2026-12-26T16:04:41.372344",
+    "remind_count": 21
   },
   "auto_generic_dahe_819": {
     "status": "unknown",
@@ -6653,8 +6653,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/yc/wytsh/ → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:14:37.791468",
-    "last_remind": "2026-12-26T09:46:12.642921",
-    "remind_count": 50
+    "last_remind": "2026-12-26T15:55:42.837770",
+    "remind_count": 51
   },
   "auto_generic_dahe_6788": {
     "status": "unknown",
@@ -6720,9 +6720,9 @@
     "remind_count": 0
   },
   "auto_generic_dahe_8904": {
-    "status": "unknown",
-    "message": "https://www.dahepiao.com/ → 无法确定",
-    "last_change": "2026-12-25T12:39:41.000315",
+    "status": "sold_out",
+    "message": "https://www.dahepiao.com/ → 已售罄",
+    "last_change": "2026-12-26T15:55:44.158652",
     "last_remind": "2026-09-19T01:08:10.054045",
     "remind_count": 0
   },
@@ -7045,8 +7045,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/news1/20201223178795.html → 有票/可购买",
     "last_change": "2026-12-21T10:58:55.215072",
-    "last_remind": "2026-12-26T09:54:32.858935",
-    "remind_count": 20
+    "last_remind": "2026-12-26T16:04:43.870072",
+    "remind_count": 21
   },
   "auto_generic_dahe_1861": {
     "status": "unknown",
@@ -7087,21 +7087,21 @@
     "status": "available",
     "message": "https://www.dahepiao.com/news1/20201223178795.html → 有票/可购买",
     "last_change": "2026-12-21T10:58:56.590970",
-    "last_remind": "2026-12-26T09:54:34.057623",
-    "remind_count": 20
+    "last_remind": "2026-12-26T16:04:48.296371",
+    "remind_count": 21
   },
   "auto_generic_wangfeishanghai": {
-    "status": "unknown",
-    "message": "https://www.dahepiao.com/yc/wangfeishanghai/ → 页面请求失败",
-    "last_change": "2026-12-26T10:01:03.049424",
-    "last_remind": "2026-12-26T03:23:14.868619",
+    "status": "available",
+    "message": "https://www.dahepiao.com/yc/wangfeishanghai/ → 可能有票（关键词交叉命中）",
+    "last_change": "2026-12-26T16:12:37.266522",
+    "last_remind": "2026-12-26T16:12:37.266522",
     "remind_count": 0
   },
   "auto_generic_wangfeibeijing": {
-    "status": "unknown",
-    "message": "https://www.dahepiao.com/yc/wangfeibeijing/ → 页面请求失败",
-    "last_change": "2026-12-26T10:01:04.153133",
-    "last_remind": "2026-12-26T03:23:16.273259",
+    "status": "available",
+    "message": "https://www.dahepiao.com/yc/wangfeibeijing/ → 可能有票（关键词交叉命中）",
+    "last_change": "2026-12-26T16:12:39.387235",
+    "last_remind": "2026-12-26T16:12:39.387235",
     "remind_count": 0
   },
   "auto_generic_dahe_351": {
@@ -7150,8 +7150,8 @@
     "status": "available",
     "message": "http://www.dahepiao.com/yanchupiaowu1/ych/2016071318416.html → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:23:00.122548",
-    "last_remind": "2026-12-26T09:54:37.937136",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:04:54.095172",
+    "remind_count": 51
   },
   "auto_generic_dahe_2038": {
     "status": "unknown",
@@ -7171,8 +7171,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/news1/20201223178795.html → 有票/可购买",
     "last_change": "2026-12-21T10:58:59.350712",
-    "last_remind": "2026-12-26T09:54:35.196528",
-    "remind_count": 20
+    "last_remind": "2026-12-26T16:04:49.467212",
+    "remind_count": 21
   },
   "auto_generic_dahe_1202": {
     "status": "unknown",
@@ -7297,8 +7297,8 @@
     "status": "available",
     "message": "http://www.dahepiao.com/yanchupiaowu1/ych/2016071318416.html → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:23:02.145254",
-    "last_remind": "2026-12-26T09:54:39.861704",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:04:57.884660",
+    "remind_count": 51
   },
   "auto_generic_dahe_5959": {
     "status": "unknown",
@@ -7332,8 +7332,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/news1/20201223178795.html → 有票/可购买",
     "last_change": "2026-12-21T10:59:02.346311",
-    "last_remind": "2026-12-26T09:54:38.887661",
-    "remind_count": 20
+    "last_remind": "2026-12-26T16:04:52.824645",
+    "remind_count": 21
   },
   "auto_generic_dahe_2928": {
     "status": "unknown",
@@ -7381,8 +7381,8 @@
     "status": "available",
     "message": "http://www.dahepiao.com/yanchupiaowu1/ych/2016071318416.html → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:23:04.314266",
-    "last_remind": "2026-12-26T09:54:42.983580",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:05:03.561865",
+    "remind_count": 51
   },
   "auto_generic_dahe_6744": {
     "status": "unknown",
@@ -7395,8 +7395,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/news1/20201223178795.html → 有票/可购买",
     "last_change": "2026-12-21T10:59:03.725425",
-    "last_remind": "2026-12-26T09:54:40.878241",
-    "remind_count": 20
+    "last_remind": "2026-12-26T16:04:55.355295",
+    "remind_count": 21
   },
   "auto_generic_dahe_5708": {
     "status": "unknown",
@@ -7465,8 +7465,8 @@
     "status": "available",
     "message": "http://www.dahepiao.com/yanchupiaowu1/ych/2016071318416.html → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:23:06.331382",
-    "last_remind": "2026-12-26T09:54:43.992792",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:05:04.734308",
+    "remind_count": 51
   },
   "auto_generic_dahe_2776": {
     "status": "unknown",
@@ -7493,8 +7493,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/news1/20201223178795.html → 有票/可购买",
     "last_change": "2026-12-21T10:59:06.378372",
-    "last_remind": "2026-12-26T09:54:48.101847",
-    "remind_count": 20
+    "last_remind": "2026-12-26T16:04:59.100904",
+    "remind_count": 21
   },
   "auto_generic_20240515464315.html": {
     "status": "unknown",
@@ -7556,8 +7556,8 @@
     "status": "available",
     "message": "http://www.dahepiao.com/yanchupiaowu1/ych/2016071318416.html → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:23:08.277260",
-    "last_remind": "2026-12-26T09:54:50.098180",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:05:07.149567",
+    "remind_count": 51
   },
   "auto_generic_dahe_5869": {
     "status": "unknown",
@@ -7640,8 +7640,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/news1/20201223178795.html → 有票/可购买",
     "last_change": "2026-12-21T10:59:11.846806",
-    "last_remind": "2026-12-26T09:54:49.076523",
-    "remind_count": 20
+    "last_remind": "2026-12-26T16:05:05.966157",
+    "remind_count": 21
   },
   "auto_generic_dahe_3102": {
     "status": "unknown",
@@ -7703,8 +7703,8 @@
     "status": "available",
     "message": "http://www.dahepiao.com/yanchupiaowu1/ych/2016071318416.html → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:23:12.405164",
-    "last_remind": "2026-12-26T09:54:52.246860",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:05:11.510771",
+    "remind_count": 51
   },
   "auto_generic_dahe_6789": {
     "status": "unknown",
@@ -7731,8 +7731,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/news1/20201223178795.html → 有票/可购买",
     "last_change": "2026-12-21T10:59:16.027819",
-    "last_remind": "2026-12-26T09:54:51.039073",
-    "remind_count": 20
+    "last_remind": "2026-12-26T16:05:09.330060",
+    "remind_count": 21
   },
   "auto_generic_dahe_4568": {
     "status": "unknown",
@@ -7787,8 +7787,8 @@
     "status": "available",
     "message": "http://www.dahepiao.com/yanchupiaowu1/ych/2016071318416.html → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:23:15.339352",
-    "last_remind": "2026-12-26T09:54:57.215740",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:05:15.122247",
+    "remind_count": 51
   },
   "auto_generic_dahe_8525": {
     "status": "unknown",
@@ -7822,8 +7822,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/news1/20201223178795.html → 有票/可购买",
     "last_change": "2026-12-26T03:16:29.655602",
-    "last_remind": "2026-12-26T09:54:53.546057",
-    "remind_count": 1
+    "last_remind": "2026-12-26T16:05:16.454865",
+    "remind_count": 2
   },
   "auto_generic_dahe_9719": {
     "status": "unknown",
@@ -7892,8 +7892,8 @@
     "status": "available",
     "message": "http://www.dahepiao.com/yanchupiaowu1/ych/2016071318416.html → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:23:17.326180",
-    "last_remind": "2026-12-26T09:54:58.148750",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:05:18.750708",
+    "remind_count": 51
   },
   "auto_generic_dahe_3656": {
     "status": "unknown",
@@ -7920,8 +7920,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/news1/20201223178795.html → 有票/可购买",
     "last_change": "2026-12-26T03:16:32.012702",
-    "last_remind": "2026-12-26T09:54:56.275380",
-    "remind_count": 1
+    "last_remind": "2026-12-26T16:05:13.889223",
+    "remind_count": 2
   },
   "auto_generic_dahe_1696": {
     "status": "unknown",
@@ -7969,8 +7969,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/yanchupiaowu1/ych/2018101548174.html → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:26:12.900312",
-    "last_remind": "2026-12-26T09:57:35.186474",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:08:26.542668",
+    "remind_count": 51
   },
   "auto_generic_dahe_9301": {
     "status": "unknown",
@@ -8046,8 +8046,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/yanchupiaowu1/ych/2018101548174.html → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:26:11.636465",
-    "last_remind": "2026-12-26T09:57:36.246548",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:08:32.135060",
+    "remind_count": 51
   },
   "auto_generic_dahe_4398": {
     "status": "unknown",
@@ -8116,8 +8116,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/yanchupiaowu1/ych/2018101548174.html → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:26:14.121077",
-    "last_remind": "2026-12-26T09:57:37.277428",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:08:33.336325",
+    "remind_count": 51
   },
   "auto_generic_dahe_6396": {
     "status": "unknown",
@@ -8165,8 +8165,8 @@
     "status": "available",
     "message": "http://www.dahepiao.com/yanchupiaowu1/ych/2018032134605.html → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:21:28.457438",
-    "last_remind": "2026-12-26T09:53:05.781422",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:03:11.905521",
+    "remind_count": 51
   },
   "auto_generic_dahe_9418": {
     "status": "unknown",
@@ -8207,8 +8207,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/yanchupiaowu1/ych/2018101548174.html → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:26:15.359442",
-    "last_remind": "2026-12-26T09:57:38.300724",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:08:52.343018",
+    "remind_count": 51
   },
   "auto_generic_dahe_4770": {
     "status": "unknown",
@@ -8277,8 +8277,8 @@
     "status": "available",
     "message": "http://www.dahepiao.com/yanchupiaowu1/ych/2016071318416.html → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:23:20.225217",
-    "last_remind": "2026-12-26T09:55:00.119000",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:05:22.388372",
+    "remind_count": 51
   },
   "auto_generic_dahe_7463": {
     "status": "unknown",
@@ -8319,8 +8319,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/news1/20201223178795.html → 有票/可购买",
     "last_change": "2026-12-21T10:59:22.811090",
-    "last_remind": "2026-12-26T09:54:59.099007",
-    "remind_count": 20
+    "last_remind": "2026-12-26T16:05:19.947261",
+    "remind_count": 21
   },
   "auto_generic_113810": {
     "status": "unknown",
@@ -8330,9 +8330,9 @@
     "remind_count": 0
   },
   "auto_generic_dahe_8993": {
-    "status": "unknown",
-    "message": "https://www.dahepiao.com/ → 无法确定",
-    "last_change": "2026-12-25T12:52:01.305527",
+    "status": "sold_out",
+    "message": "https://www.dahepiao.com/ → 已售罄",
+    "last_change": "2026-12-26T16:08:33.336240",
     "last_remind": "2026-09-19T01:17:43.782502",
     "remind_count": 0
   },
@@ -8340,8 +8340,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/yanchupiaowu1/ych/2018101548174.html → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:26:16.574791",
-    "last_remind": "2026-12-26T09:57:39.391133",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:08:36.634894",
+    "remind_count": 51
   },
   "auto_generic_dahe_8466": {
     "status": "unknown",
@@ -8396,8 +8396,8 @@
     "status": "available",
     "message": "http://www.dahepiao.com/yanchupiaowu1/ych/2016071318416.html → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:23:22.951305",
-    "last_remind": "2026-12-26T09:55:01.075470",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:05:27.141157",
+    "remind_count": 51
   },
   "auto_generic_dahe_5335": {
     "status": "unknown",
@@ -8431,8 +8431,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/yanchupiaowu1/ych/2018101548174.html → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:26:17.817413",
-    "last_remind": "2026-12-26T09:57:40.583155",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:08:40.121885",
+    "remind_count": 51
   },
   "auto_generic_dahe_5934": {
     "status": "unknown",
@@ -8466,8 +8466,8 @@
     "status": "available",
     "message": "http://www.dahepiao.com/yanchupiaowu1/ych/2016071318416.html → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:23:24.452336",
-    "last_remind": "2026-12-26T09:55:03.921302",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:05:30.160140",
+    "remind_count": 51
   },
   "auto_generic_dahe_9629": {
     "status": "unknown",
@@ -8494,15 +8494,15 @@
     "status": "available",
     "message": "https://www.dahepiao.com/news1/20201223178795.html → 有票/可购买",
     "last_change": "2026-12-21T10:59:25.679746",
-    "last_remind": "2026-12-26T09:55:02.670191",
-    "remind_count": 20
+    "last_remind": "2026-12-26T16:05:25.661717",
+    "remind_count": 21
   },
   "auto_generic_dahe_2118": {
     "status": "available",
     "message": "https://www.dahepiao.com/yanchupiaowu1/ych/2018101548174.html → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:26:19.553011",
-    "last_remind": "2026-12-26T09:57:41.757463",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:08:41.420520",
+    "remind_count": 51
   },
   "auto_generic_dahe_2012": {
     "status": "unknown",
@@ -8536,8 +8536,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/yanchupiaowu1/ych/2018101548174.html → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:26:20.769524",
-    "last_remind": "2026-12-26T09:57:42.827291",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:08:42.720902",
+    "remind_count": 51
   },
   "auto_generic_dahe_539": {
     "status": "unknown",
@@ -8627,8 +8627,8 @@
     "status": "available",
     "message": "http://www.dahepiao.com/yanchupiaowu1/ych/2016071318416.html → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:23:26.978780",
-    "last_remind": "2026-12-26T09:55:05.875875",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:05:33.823890",
+    "remind_count": 51
   },
   "auto_generic_3052": {
     "status": "unknown",
@@ -8655,8 +8655,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/yanchupiaowu1/ych/2018101548174.html → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:26:22.116001",
-    "last_remind": "2026-12-26T09:57:43.918028",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:08:43.897351",
+    "remind_count": 51
   },
   "auto_generic_1463": {
     "status": "unknown",
@@ -8697,8 +8697,8 @@
     "status": "available",
     "message": "http://www.dahepiao.com/yanchupiaowu1/ych/2016071318416.html → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:23:28.586574",
-    "last_remind": "2026-12-26T09:55:08.207609",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:05:35.911845",
+    "remind_count": 51
   },
   "auto_generic_dahe_9076": {
     "status": "unknown",
@@ -8732,8 +8732,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/yanchupiaowu1/ych/2018101548174.html → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:26:23.478062",
-    "last_remind": "2026-12-26T09:57:44.865579",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:08:45.226922",
+    "remind_count": 51
   },
   "auto_generic_dahe_913": {
     "status": "unknown",
@@ -8809,8 +8809,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/yanchupiaowu1/ych/2018101548174.html → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:26:24.827746",
-    "last_remind": "2026-12-26T09:57:45.851785",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:08:47.210703",
+    "remind_count": 51
   },
   "auto_generic_dahe_2022": {
     "status": "unknown",
@@ -8830,8 +8830,8 @@
     "status": "available",
     "message": "http://www.dahepiao.com/yanchupiaowu1/ych/2016071318416.html → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:23:31.713691",
-    "last_remind": "2026-12-26T09:55:11.506171",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:05:37.188190",
+    "remind_count": 51
   },
   "auto_generic_dahe_9987": {
     "status": "unknown",
@@ -8858,8 +8858,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/yanchupiaowu1/ych/2018101548174.html → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:26:26.092201",
-    "last_remind": "2026-12-26T09:57:46.922621",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:08:49.076368",
+    "remind_count": 51
   },
   "auto_generic_dahe_4799": {
     "status": "unknown",
@@ -8900,8 +8900,8 @@
     "status": "available",
     "message": "http://www.dahepiao.com/yanchupiaowu1/ych/2016071318416.html → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:23:33.115186",
-    "last_remind": "2026-12-26T09:55:12.867951",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:05:42.192161",
+    "remind_count": 51
   },
   "auto_generic_dahe_5724": {
     "status": "unknown",
@@ -8935,8 +8935,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/yanchupiaowu1/ych/2018101548174.html → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:26:27.723577",
-    "last_remind": "2026-12-26T09:57:47.905025",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:08:51.251551",
+    "remind_count": 51
   },
   "auto_generic_dahe_1730": {
     "status": "unknown",
@@ -8977,8 +8977,8 @@
     "status": "available",
     "message": "http://www.dahepiao.com/yanchupiaowu1/ych/2016071318416.html → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:23:35.065144",
-    "last_remind": "2026-12-26T09:55:14.970191",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:05:43.430903",
+    "remind_count": 51
   },
   "auto_generic_dahe_8067": {
     "status": "unknown",
@@ -9009,9 +9009,9 @@
     "remind_count": 0
   },
   "auto_generic_dahe_5968": {
-    "status": "unknown",
-    "message": "https://www.dahepiao.com/ → 无法确定",
-    "last_change": "2026-12-25T12:52:11.987660",
+    "status": "sold_out",
+    "message": "https://www.dahepiao.com/ → 已售罄",
+    "last_change": "2026-12-26T16:08:54.808423",
     "last_remind": "2026-09-19T01:17:56.434488",
     "remind_count": 0
   },
@@ -9019,8 +9019,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/yanchupiaowu1/ych/2018101548174.html → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:26:29.279210",
-    "last_remind": "2026-12-26T09:57:49.020567",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:08:53.478536",
+    "remind_count": 51
   },
   "auto_generic_dahe_1454": {
     "status": "unknown",
@@ -9047,8 +9047,8 @@
     "status": "available",
     "message": "http://www.dahepiao.com/yanchupiaowu1/ych/2016071318416.html → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:23:36.301928",
-    "last_remind": "2026-12-26T09:55:15.909098",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:05:44.652400",
+    "remind_count": 51
   },
   "auto_generic_dahe_408": {
     "status": "unknown",
@@ -9068,8 +9068,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/yanchupiaowu1/ych/2018101548174.html → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:26:30.491538",
-    "last_remind": "2026-12-26T09:57:50.043554",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:08:54.808532",
+    "remind_count": 51
   },
   "auto_generic_dahe_2715": {
     "status": "unknown",
@@ -9117,8 +9117,8 @@
     "status": "available",
     "message": "http://www.dahepiao.com/yanchupiaowu1/ych/2016071318416.html → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:23:37.439215",
-    "last_remind": "2026-12-26T09:55:17.065094",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:05:46.512697",
+    "remind_count": 51
   },
   "auto_generic_dahe_6666": {
     "status": "unknown",
@@ -9135,9 +9135,9 @@
     "remind_count": 0
   },
   "auto_generic_dahe_6032": {
-    "status": "unknown",
-    "message": "https://www.dahepiao.com/ → 无法确定",
-    "last_change": "2026-12-25T12:52:16.044591",
+    "status": "sold_out",
+    "message": "https://www.dahepiao.com/ → 已售罄",
+    "last_change": "2026-12-26T16:09:00.183606",
     "last_remind": "2026-09-19T01:18:00.297758",
     "remind_count": 0
   },
@@ -9145,8 +9145,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/yanchupiaowu1/ych/2018101548174.html → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:26:31.740301",
-    "last_remind": "2026-12-26T09:57:51.166721",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:08:58.900257",
+    "remind_count": 51
   },
   "auto_generic_dahe_7456": {
     "status": "unknown",
@@ -9180,8 +9180,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/yanchupiaowu1/ych/2018101548174.html → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:26:32.975054",
-    "last_remind": "2026-12-26T09:57:52.296248",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:09:00.183701",
+    "remind_count": 51
   },
   "auto_generic_dahe_6206": {
     "status": "unknown",
@@ -9292,8 +9292,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/yanchupiaowu1/ych/2018101548174.html → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:26:34.188858",
-    "last_remind": "2026-12-26T09:57:53.425071",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:09:01.464063",
+    "remind_count": 51
   },
   "auto_generic_dahe_5235": {
     "status": "unknown",
@@ -9331,9 +9331,9 @@
     "remind_count": 0
   },
   "auto_generic_dahe_424": {
-    "status": "unknown",
-    "message": "https://www.dahepiao.com/ → 无法确定",
-    "last_change": "2026-12-25T12:52:20.037901",
+    "status": "sold_out",
+    "message": "https://www.dahepiao.com/ → 已售罄",
+    "last_change": "2026-12-26T16:09:03.165615",
     "last_remind": "2026-09-19T01:18:04.767036",
     "remind_count": 0
   },
@@ -9341,8 +9341,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/yanchupiaowu1/ych/2018101548174.html → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:26:35.787830",
-    "last_remind": "2026-12-26T09:57:54.397796",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:09:05.335300",
+    "remind_count": 51
   },
   "auto_generic_dahe_9331": {
     "status": "unknown",
@@ -9404,8 +9404,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/yanchupiaowu1/ych/2018101548174.html → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:26:37.463656",
-    "last_remind": "2026-12-26T09:57:55.389624",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:09:06.564742",
+    "remind_count": 51
   },
   "auto_generic_dahe_6614": {
     "status": "unknown",
@@ -9436,9 +9436,9 @@
     "remind_count": 0
   },
   "auto_generic_dahe_6418": {
-    "status": "unknown",
-    "message": "https://www.dahepiao.com/ → 无法确定",
-    "last_change": "2026-12-25T12:52:22.690078",
+    "status": "sold_out",
+    "message": "https://www.dahepiao.com/ → 已售罄",
+    "last_change": "2026-12-26T16:09:07.751834",
     "last_remind": "2026-09-19T01:18:08.080020",
     "remind_count": 0
   },
@@ -9446,8 +9446,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/yanchupiaowu1/ych/2018101548174.html → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:26:38.626257",
-    "last_remind": "2026-12-26T09:57:56.326837",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:09:09.170981",
+    "remind_count": 51
   },
   "auto_generic_dahe_5894": {
     "status": "unknown",
@@ -9481,8 +9481,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/yanchupiaowu1/ych/2018101548174.html → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:26:39.769685",
-    "last_remind": "2026-12-26T09:57:57.264519",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:09:08.054887",
+    "remind_count": 51
   },
   "auto_generic_dahe_9395": {
     "status": "unknown",
@@ -9523,8 +9523,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/yanchupiaowu1/ych/2018101548174.html → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:26:40.963143",
-    "last_remind": "2026-12-26T09:57:58.403927",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:09:11.353649",
+    "remind_count": 51
   },
   "auto_generic_dahe_4831": {
     "status": "unknown",
@@ -9572,8 +9572,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/yanchupiaowu1/ych/2018101548174.html → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:26:42.423539",
-    "last_remind": "2026-12-26T09:57:59.345478",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:09:12.513702",
+    "remind_count": 51
   },
   "auto_generic_dahe_6202": {
     "status": "unknown",
@@ -9590,11 +9590,11 @@
     "remind_count": 0
   },
   "auto_generic_dzqszych": {
-    "status": "available",
-    "message": "https://www.dahepiao.com/yc/dzqszych/ → 可能有票（关键词交叉命中）",
-    "last_change": "2026-09-29T18:34:45.169018",
+    "status": "unknown",
+    "message": "https://www.dahepiao.com/yc/dzqszych/ → 页面请求失败",
+    "last_change": "2026-12-26T16:20:02.413983",
     "last_remind": "2026-12-26T10:07:05.769024",
-    "remind_count": 349
+    "remind_count": 0
   },
   "auto_generic_dahe_7561": {
     "status": "unknown",
@@ -9635,8 +9635,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/yanchupiaowu1/ych/2018101548174.html → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:26:43.875730",
-    "last_remind": "2026-12-26T09:58:00.290737",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:09:13.865647",
+    "remind_count": 51
   },
   "auto_generic_dahe_1065": {
     "status": "unknown",
@@ -9698,8 +9698,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/yanchupiaowu1/ych/2018101548174.html → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:26:45.027470",
-    "last_remind": "2026-12-26T09:58:01.246037",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:09:16.640574",
+    "remind_count": 51
   },
   "auto_generic_dahe_1755": {
     "status": "unknown",
@@ -9775,8 +9775,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/yanchupiaowu1/ych/2018101548174.html → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:26:46.364599",
-    "last_remind": "2026-12-26T09:58:02.195494",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:09:18.566101",
+    "remind_count": 51
   },
   "auto_generic_dahe_3573": {
     "status": "unknown",
@@ -9803,15 +9803,15 @@
     "status": "available",
     "message": "https://www.dahepiao.com/yanchupiaowu1/ych/2017081629094.html → 可能有票（关键词交叉命中）",
     "last_change": "2026-09-29T18:30:48.918423",
-    "last_remind": "2026-12-26T10:03:42.622961",
-    "remind_count": 349
+    "last_remind": "2026-12-26T16:15:45.220143",
+    "remind_count": 350
   },
   "auto_generic_xusongshanghai": {
     "status": "available",
     "message": "https://www.dahepiao.com/yc/xusongshanghai/ → 可能有票（关键词交叉命中）",
     "last_change": "2026-09-29T18:30:50.259002",
-    "last_remind": "2026-12-26T10:03:59.430767",
-    "remind_count": 349
+    "last_remind": "2026-12-26T16:15:47.919030",
+    "remind_count": 350
   },
   "auto_generic_dahe_6273": {
     "status": "unknown",
@@ -9894,8 +9894,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/yanchupiaowu1/ych/2018101548174.html → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:26:47.669885",
-    "last_remind": "2026-12-26T09:58:03.135495",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:09:21.707279",
+    "remind_count": 51
   },
   "auto_generic_dahe_4061": {
     "status": "unknown",
@@ -9971,8 +9971,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/yanchupiaowu1/ych/2018101548174.html → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:26:48.832494",
-    "last_remind": "2026-12-26T09:58:04.074110",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:09:20.503146",
+    "remind_count": 51
   },
   "auto_generic_dahe_1867": {
     "status": "unknown",
@@ -10073,9 +10073,9 @@
     "remind_count": 22
   },
   "auto_generic_dahe_2397": {
-    "status": "unknown",
-    "message": "https://www.dahepiao.com/ → 无法确定",
-    "last_change": "2026-12-25T12:52:34.688488",
+    "status": "sold_out",
+    "message": "https://www.dahepiao.com/ → 已售罄",
+    "last_change": "2026-12-26T16:09:24.528449",
     "last_remind": "2026-09-19T01:18:19.470976",
     "remind_count": 0
   },
@@ -10083,8 +10083,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/yanchupiaowu1/ych/2018101548174.html → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:26:50.248751",
-    "last_remind": "2026-12-26T09:58:06.146507",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:09:23.089229",
+    "remind_count": 51
   },
   "auto_generic_4873": {
     "status": "unknown",
@@ -10115,9 +10115,9 @@
     "remind_count": 0
   },
   "auto_generic_dahe_9348": {
-    "status": "unknown",
-    "message": "https://www.dahepiao.com/ → 无法确定",
-    "last_change": "2026-12-25T12:52:36.066253",
+    "status": "sold_out",
+    "message": "https://www.dahepiao.com/ → 已售罄",
+    "last_change": "2026-12-26T16:09:26.899623",
     "last_remind": "2026-09-19T01:18:21.708269",
     "remind_count": 0
   },
@@ -10125,8 +10125,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/yanchupiaowu1/ych/2018101548174.html → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:26:51.628840",
-    "last_remind": "2026-12-26T09:58:05.209430",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:09:25.514107",
+    "remind_count": 51
   },
   "auto_generic_dahe_6982": {
     "status": "unknown",
@@ -10181,8 +10181,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/yanchupiaowu1/ych/2018101548174.html → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:26:52.930256",
-    "last_remind": "2026-12-26T09:58:08.444629",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:09:40.836135",
+    "remind_count": 51
   },
   "auto_generic_dahe_43": {
     "status": "unknown",
@@ -10237,8 +10237,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/yanchupiaowu1/ych/2018101548174.html → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:26:54.173171",
-    "last_remind": "2026-12-26T09:58:07.360623",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:09:28.030942",
+    "remind_count": 51
   },
   "auto_generic_dahe_7917": {
     "status": "unknown",
@@ -10265,8 +10265,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/yanchupiaowu1/ych/2018101548174.html → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:26:55.436076",
-    "last_remind": "2026-12-26T09:58:09.388981",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:09:29.237345",
+    "remind_count": 51
   },
   "auto_generic_dahe_8462": {
     "status": "unknown",
@@ -10342,8 +10342,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/yanchupiaowu1/ych/2018101548174.html → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:26:56.581159",
-    "last_remind": "2026-12-26T09:58:10.333944",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:09:31.494015",
+    "remind_count": 51
   },
   "auto_generic_dahe_5212": {
     "status": "unknown",
@@ -10447,8 +10447,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/yanchupiaowu1/ych/2018101548174.html → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:26:57.730601",
-    "last_remind": "2026-12-26T09:58:12.252306",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:09:34.140342",
+    "remind_count": 51
   },
   "auto_generic_dahe_8071": {
     "status": "unknown",
@@ -10496,8 +10496,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/yanchupiaowu1/ych/2018101548174.html → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:26:58.878451",
-    "last_remind": "2026-12-26T09:58:11.320354",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:09:32.819701",
+    "remind_count": 51
   },
   "auto_generic_116223": {
     "status": "unknown",
@@ -10577,9 +10577,9 @@
     "remind_count": 0
   },
   "auto_generic_dahe_6199": {
-    "status": "unknown",
-    "message": "https://www.dahepiao.com/ → 无法确定",
-    "last_change": "2026-12-25T12:52:50.928249",
+    "status": "sold_out",
+    "message": "https://www.dahepiao.com/ → 已售罄",
+    "last_change": "2026-12-26T16:09:35.329371",
     "last_remind": "2026-09-19T01:18:30.726249",
     "remind_count": 0
   },
@@ -10587,8 +10587,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/yanchupiaowu1/ych/2018101548174.html → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:27:00.092252",
-    "last_remind": "2026-12-26T09:58:14.208806",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:09:36.993394",
+    "remind_count": 51
   },
   "auto_generic_dahe_3813": {
     "status": "unknown",
@@ -10636,8 +10636,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/yanchupiaowu1/ych/2018101548174.html → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:27:01.308886",
-    "last_remind": "2026-12-26T09:58:13.197636",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:09:39.667563",
+    "remind_count": 51
   },
   "auto_generic_115827": {
     "status": "unknown",
@@ -13058,8 +13058,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/news1/yanchu/20240910487220.html → 有票/可购买",
     "last_change": "2026-12-13T02:27:21.466129",
-    "last_remind": "2026-12-26T09:58:44.742052",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:10:12.979699",
+    "remind_count": 51
   },
   "auto_generic_dahe_524": {
     "status": "unknown",
@@ -13170,8 +13170,8 @@
     "status": "available",
     "message": "https://www.dahepiao.com/yc/xusongbeijing/ → 可能有票（关键词交叉命中）",
     "last_change": "2026-09-29T18:30:53.347997",
-    "last_remind": "2026-12-26T10:03:46.632363",
-    "remind_count": 349
+    "last_remind": "2026-12-26T16:15:50.130806",
+    "remind_count": 350
   },
   "auto_generic_dahe_8938": {
     "status": "unknown",
@@ -13580,9 +13580,9 @@
     "remind_count": 0
   },
   "auto_generic_dahe_7915": {
-    "status": "unknown",
-    "message": "https://www.dahepiao.com/ → 无法确定",
-    "last_change": "2026-12-25T12:55:30.239436",
+    "status": "sold_out",
+    "message": "https://www.dahepiao.com/ → 已售罄",
+    "last_change": "2026-12-26T16:12:41.893455",
     "last_remind": "2026-09-19T01:20:24.649790",
     "remind_count": 0
   },
@@ -13618,8 +13618,8 @@
     "status": "available",
     "message": "https://www.ypiao.com/news_61/ → 有票/可购买",
     "last_change": "2026-12-25T00:19:27.112384",
-    "last_remind": "2026-12-26T10:01:04.783116",
-    "remind_count": 6
+    "last_remind": "2026-12-26T16:12:58.929920",
+    "remind_count": 7
   },
   "auto_generic_ypiao_3806": {
     "status": "unknown",
@@ -13629,10 +13629,10 @@
     "remind_count": 0
   },
   "auto_generic_20230721403690.html": {
-    "status": "unknown",
-    "message": "https://www.dahepiao.com/news1/yanchu/20230721403690.html → 页面请求失败",
-    "last_change": "2026-12-26T10:01:08.132693",
-    "last_remind": "2026-12-26T03:23:17.662288",
+    "status": "available",
+    "message": "https://www.dahepiao.com/news1/yanchu/20230721403690.html → 有票/可购买",
+    "last_change": "2026-12-26T16:12:40.653748",
+    "last_remind": "2026-12-26T16:12:40.653748",
     "remind_count": 0
   },
   "auto_generic_ypiao_6755": {
@@ -17482,8 +17482,8 @@
     "status": "available",
     "message": "http://www.dahepiao.com/yanchupiaowu1/ych/2018032134605.html → 可能有票（关键词交叉命中）",
     "last_change": "2026-12-13T02:21:29.768125",
-    "last_remind": "2026-12-26T09:53:06.942237",
-    "remind_count": 50
+    "last_remind": "2026-12-26T16:03:13.086370",
+    "remind_count": 51
   },
   "auto_generic_dahe_4700": {
     "status": "unknown",
@@ -17766,11 +17766,11 @@
     "remind_count": 0
   },
   "auto_generic_dahe_4553": {
-    "status": "available",
-    "message": "https://www.dahepiao.com/yanchupiaowu1/ych/2016103122205.html → 可能有票（关键词交叉命中）",
-    "last_change": "2026-09-29T18:32:02.937233",
+    "status": "unknown",
+    "message": "https://www.dahepiao.com/yanchupiaowu1/ych/2016103122205.html → 页面请求失败",
+    "last_change": "2026-12-26T16:17:29.551300",
     "last_remind": "2026-12-26T10:05:06.044025",
-    "remind_count": 349
+    "remind_count": 0
   },
   "auto_generic_dahe_2370": {
     "status": "unknown",
@@ -18151,10 +18151,10 @@
     "remind_count": 0
   },
   "auto_generic_dahe_4326": {
-    "status": "unknown",
-    "message": "https://www.dahepiao.com/yanchupiaowu1/ych/20230428378539.html → 页面请求失败",
-    "last_change": "2026-12-26T09:48:26.049822",
-    "last_remind": "2026-12-26T03:09:57.726414",
+    "status": "available",
+    "message": "https://www.dahepiao.com/yanchupiaowu1/ych/20230428378539.html → 可能有票（关键词交叉命中）",
+    "last_change": "2026-12-26T15:58:09.108507",
+    "last_remind": "2026-12-26T15:58:09.108507",
     "remind_count": 0
   },
   "auto_generic_dahe_8033": {
@@ -24871,9 +24871,9 @@
     "remind_count": 0
   },
   "auto_generic_dahe_3415": {
-    "status": "unknown",
-    "message": "https://www.dahepiao.com → 无法确定",
-    "last_change": "2026-12-25T12:47:17.986969",
+    "status": "sold_out",
+    "message": "https://www.dahepiao.com → 已售罄",
+    "last_change": "2026-12-26T16:03:20.422025",
     "last_remind": "",
     "remind_count": 0
   },
